@@ -1,0 +1,10 @@
+{
+    "name": "Avstudio",
+    "namespace": "Theme\\Avstudio\\",
+    "description": "This is a basic theme",
+    "author": "CMS Technologies",
+    "version": "1.0",
+    "required_plugins": [
+
+    ]
+}

@@ -1,0 +1,1347 @@
+/* title, des yellow: #efc40d; font Gilroy */
+@font-face {
+  font-family: 'Pasajero';
+ src: url('../fonts/Pasajero.eot');
+    src: url('../fonts/Pasajero.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Pasajero.woff2') format('woff2'),
+        url('../fonts/Pasajero.woff') format('woff'),
+        url('../fonts/Pasajero.ttf') format('truetype'),
+        url('../fonts/Pasajero.svg#Gilroy-Light') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Gilroy';
+    src: url('../fonts/Gilroy-Light.eot');
+    src: url('../fonts/Gilroy-Light.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Gilroy-Light.woff2') format('woff2'),
+        url('../fonts/Gilroy-Light.woff') format('woff'),
+        url('../fonts/Gilroy-Light.ttf') format('truetype'),
+        url('../fonts/Gilroy-Light.svg#Gilroy-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Gilroy Bold';
+    src: url('../fonts/Gilroy-ExtraBold.eot');
+    src: url('../fonts/Gilroy-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Gilroy-ExtraBold.woff2') format('woff2'),
+        url('../fonts/Gilroy-ExtraBold.woff') format('woff'),
+        url('../fonts/Gilroy-ExtraBold.ttf') format('truetype'),
+        url('../fonts/Gilroy-ExtraBold.svg#Gilroy-ExtraBold') format('svg');
+    font-weight: 800;
+    font-style: normal;
+}
+
+
+
+@font-face {
+    font-family: 'UTM Avo Bold';
+    src: url('../fonts/UTMAvoBold.eot');
+    src: url('../fonts/UTMAvoBold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/UTMAvoBold.woff2') format('woff2'),
+        url('../fonts/UTMAvoBold.woff') format('woff'),
+        url('../fonts/UTMAvoBold.svg#UTMAvoBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'UTM Avo';
+    src: url('../fonts/UTMAvo.eot');
+    src: url('../fonts/UTMAvo.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/UTMAvo.woff2') format('woff2'),
+        url('../fonts/UTMAvo.woff') format('woff'),
+        url('../fonts/UTMAvo.svg#UTMAvo') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+img.grayscale {
+  filter: url("data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\'><filter id=\'grayscale\'><feColorMatrix type=\'matrix\' values=\'0.3333 0.3333 0.3333 0 0 0.3333 0.3333 0.3333 0 0 0.3333 0.3333 0.3333 0 0 0 0 0 1 0\'/></filter></svg>#grayscale"); /* Firefox 3.5+ */
+  filter: gray; /* IE6-9 */
+  -webkit-filter: grayscale(100%); /* Chrome 19+ & Safari 6+ */
+    -webkit-transition: all .5s ease-in-out;
+}
+
+img.grayscale:hover {
+  filter: none;
+  -webkit-filter: grayscale(0%);
+  -webkit-transform: scale(1);
+}
+
+
+
+body{
+	font-family: "Gilroy";
+	background: #000;
+	color: #fff;
+	font-size: 16px;
+	overflow-x: hidden;
+	
+}
+
+h1, h2, h3, h4, h5, h6, p{
+	font-family: "Gilroy";
+}
+.yellow{
+	color: #efc40d !important;
+}
+
+.navbar-default .navbar-nav>li>a{
+	text-align: center;
+}
+
+
+#top-navbar-menu{
+	height: 160px !important;
+	z-index: 99;
+}
+
+b, strong{
+	font-family: "Gilroy Bold";
+}
+
+a{
+	color: #fff;
+}
+
+input[type="text"], textarea.form-control{
+	background: #c6c6c6;
+}
+input:focus, textarea:focus {
+  background-color: #fff;
+}
+
+.mt20{
+	margin-top: 20px;
+}
+
+.mt30{
+	margin-top: 30px;
+}
+
+.mt40{
+	margin-top: 40px;
+}
+.mt60{
+	margin-top: 60px;
+}
+.mt100{
+	margin-top: 100px;
+}
+
+.navbar{
+	height: 100px !important;
+}
+
+.navbar-default{
+	background: transparent;
+	border: none;
+}
+
+.navbar-default .navbar-nav>.active>a, .navbar-default .navbar-nav>.active>a:focus, .navbar-default .navbar-nav>.active>a:hover{
+	background: transparent;
+}
+
+
+#topmenu{
+	background: url(/public/img/khungsat-ngang.png) repeat-x top left;
+	width: 100%;
+	margin-top: 20px;
+	background-size: 125px 40px;
+}
+
+#banner{
+	height: 690px;
+	overflow: hidden;
+	display: block;
+}
+
+#banner .owl-stage-outer{
+	height: 650px !important;
+}
+
+#banner .owl-nav{
+	position: absolute;
+	top: 300px;
+	width: 100%;
+}
+
+#banner .owl-nav img{
+	width: 70px;
+}
+
+#banner .owl-nav .owl-prev{
+	left: 98px;
+	position: absolute;
+}
+
+
+#banner .owl-nav .owl-prev:focus, #banner .owl-nav .owl-next:focus{
+	outline: none;
+}
+
+#banner .owl-nav .owl-next{
+	right: 80px;
+	position: absolute;
+}
+
+#our-clients-slider .owl-nav{
+	position: absolute;
+	top: 160px;
+	width: 100%;
+}
+
+#our-clients-slider .owl-nav img{
+	width: 70px;
+}
+
+#our-clients-slider .owl-nav .owl-prev{
+	left: 28px;
+	position: absolute;
+}
+
+#av-our-clients .container{
+	position: relative;
+}
+
+#our-clients-slider-dots{
+	position: absolute;
+    bottom: -70px;
+    left: 50%;
+    z-index: 10000;
+    margin-left: -230px;
+}
+
+#our-clients-slider-dots:before{
+	content: "";
+    border-bottom: 1px solid #4c4829;
+    position: absolute;
+    width: 426px;
+    top: 89px;
+    left: 19px;
+    z-index: -1;
+}
+
+#our-clients-slider-dots li{
+	float: left;
+    font-size: 2.9em;
+    padding: 55px;
+    color: #4c4829;
+    cursor: pointer;
+}
+
+#our-clients-slider-dots li.active{
+	 color: #efc40d;
+}
+
+#our-clients-slider .owl-nav .owl-prev:focus, #our-clients-slider .owl-nav .owl-next:focus{
+	outline: none;
+}
+
+#our-clients-slider .owl-nav .owl-next{
+	right: 118px;
+	position: absolute;
+}
+
+.container-wrapper{
+	width: 100%;
+	height: 100%;
+}
+
+.container-wrapper::before{
+	content: "";
+    background: url(/public/img/left-khung-sk.png) repeat-y top center;
+    width: 80px;
+    display: block;
+    height: 100%;
+    background-size: 40px 120px;
+    position: fixed;
+    z-index: 100;
+    top: 20px;
+    left: 50%;
+    margin-left: -590px;
+}
+
+.container-wrapper::after{
+	content: "";
+    background: url(/public/img/left-khung-sk.png) repeat-y top center;
+    width: 80px;
+    display: block;
+    height: 100%;
+    background-size: 40px 120px;
+    position: fixed;
+    z-index: 100;
+    top: 20px;
+    right: 50%;
+    margin-right: -590px;
+}
+
+.border-slider{
+	padding-left: 0px;
+	padding-right: 0px;
+	top: -60px;
+	position: relative;
+}
+.border-slider hr{
+	border-top: 1px solid #FCBC01;
+}
+
+.navbar-left{
+	margin-left: 45px;
+	width: 40%;
+	position: relative;
+}
+
+.navbar-default .navbar-nav>.open>a, .navbar-default .navbar-nav>.open>a:focus, .navbar-default .navbar-nav>.open>a:hover{
+	background: transparent;
+}
+
+.navbar-left li{
+	background: url(/public/img/menu-light-left-off.png) no-repeat top center;
+    position: relative;
+    padding: 0px 20px;
+    width: 157px;
+    height: 70px;
+    background-size: 60px;
+    top: 16px;
+    left: -10px;
+    cursor: pointer;
+}
+
+.navbar-left > li::before{
+	content: '';
+	height: 1px;
+	/*content: "";
+    background: url(/public/img/menu-light-left-off.png) no-repeat top center;
+    width: 70px;
+    height: 70px;
+    background-size: 70px;
+    position: absolute;
+    top: 10px;*/
+}
+
+.navbar-left > li:hover::before{
+	/*content: "";
+    background: url(/public/img/menu-light-left-on.png) no-repeat top center;
+    width: 120px;
+    height: 120px;
+    background-size: 75px;
+    position: absolute;
+    top: 12px;
+    left: -2px;*/
+    content: "";
+    background: url(/public/img/menu-light-left-on.png) no-repeat top center;
+    width: 70px;
+	height: 120px;
+	background-size: 70px 105px;
+	position: absolute;
+	 transition: height 500ms;
+	top: 0px;
+	right:38px;
+}
+
+.navbar-left > li > a{
+	text-align: right;
+	position: relative;
+	top: 70px;
+	color: #fff !important;
+	padding: 20px 0px;
+	left: 20px;
+}
+
+
+.navbar-right{
+	margin-right: 25px;
+	width: 40%;
+	position: relative;
+}
+
+.navbar-right li{
+    background: url(/public/img/menu-light-right-off.png) no-repeat top center;
+    position: relative;
+    padding: 0px 20px;
+    width: 157px;
+    height: 70px;
+    background-size: 60px;
+    top: 16px;
+    left: 20px;
+    cursor: pointer;
+    
+  
+}
+
+.navbar-right > li::before{
+	content: "";
+	height: 1px;
+	
+ 
+   /* background: url(/public/img/menu-light-right-off.png) no-repeat top center;*/
+  /*  width: 70px;
+    height: 70px;
+    background-size: 70px;
+    position: absolute;
+    top: 10px;*/
+}
+
+
+
+.navbar-left > li:hover a, .navbar-right > li:hover a{
+	font-family: 'Gilroy Bold';
+	color: #efc40d !important;
+	transition: 300ms ease-in-out;
+	font-size: 1.3em;
+}
+.navbar-right > li:hover::before{
+	content: "";
+    background: url(/public/img/menu-light-right-on.png) no-repeat top center;
+    width: 70px;
+	height: 120px;
+	background-size: 70px 105px;
+	position: absolute;
+	 transition: height 500ms;
+	top: 0px;
+	left:38px;
+    
+}
+
+.navbar-right > li a{
+	position: relative;
+	top: 70px;
+	left: -20px;
+	color: #fff !important;
+	padding: 20px 0px;
+}
+
+#logo-top{
+	background: url(/public/img/logo-av.png) no-repeat top center;
+    width: 250px;
+    height: 150px;
+    position: absolute;
+    background-size: 200px;
+    left: 50%;
+    top: 0px;
+    margin-left: -140px;
+}
+
+#logo-top a{
+	width: 250px;
+	height: 130px;
+}
+
+#slider-wrapper{
+	position: relative;
+}
+
+#banner .item img{
+	opacity: 0.7;
+}
+
+
+
+#bg-text-banner-slider{
+	background: url(/public/img/bg-text-banner-slider.png) no-repeat top left;
+    width: 628px;
+    height: 202px;
+    background-size: 628px 202px;
+    position: absolute;
+    bottom: 70px;
+	z-index: 10;
+	padding: 20px 20px 20px 90px;
+}
+
+#bg-text-banner-slider .title{
+	font-family: "Gilroy Bold";
+	font-size: 3.7em;	
+	line-height: 1em;
+}
+
+#bg-text-banner-slider .description{
+	font-family: "Gilroy";
+	font-size: 2.4em;
+}
+
+#bg-text-banner-slider .description .underline{
+	border-bottom: 1px solid;
+    top: -10px;
+    position: relative;
+}
+
+#bg-text-banner-slider .description .strong{
+	font-family: "Gilroy Bold";	
+}
+
+.av-container .av-title{
+	font-family: "Gilroy";
+    text-align: center;
+    font-size: 2.5em;
+    color: #efc40d;
+}
+
+.av-container .av-description{
+	text-align: justify;
+	font-size: 16px;
+}
+
+#av-service{
+	 background:url(../img/black_mamba.png) repeat;
+	margin-top: -30px;
+}
+
+#av-service .av-items{
+	
+}
+
+#av-service .av-items .av-item{
+	position: relative;
+}
+
+#av-service .av-items .av-item .title{
+	font-family: "Gilroy";
+	background: url(/public/img/bg-item-text.png) no-repeat top left;
+	width: 314px;
+	height: 130px;
+	background-size: 314px 100%;
+	display: block;
+	position: absolute;
+	bottom: 0px;
+	font-size: 2.6em;
+    line-height: 1.1em;
+    padding: 18px 30px;
+    text-transform: uppercase;
+	
+}
+
+#av-service .av-items .av-item a{
+	color: #fff;
+	text-decoration: none;
+}
+
+#av-service .av-items .av-item img{
+	width: 100%;
+	height: 340px;
+	object-fit: contain;
+}
+
+#av-service .av-items .row{
+	margin-bottom: 30px;
+}
+
+#av-service .av-items .av-item .title .yellow{
+	display: block;
+	color: #efc40d;
+}
+
+#av-our-clients .container{
+	background: url(/public/img/bg-home-our-clients.png) no-repeat top center;
+	height: 600px;
+	background-size: cover;
+}
+
+#av-our-clients .container #our-clients-slider{
+	margin-top: 30px;
+	padding: 20px 60px;
+}
+
+#av-our-clients .information-our-clients .av-comment-client{
+	font-family: 'UTM Avo';
+	font-size: 1.4em;
+	line-height: 1.8em;
+	text-align: justify;
+	padding-left: 24px;
+}
+
+#av-our-clients .information-our-clients .av-comment-client strong{
+	color: #efc40d;
+	display: block;
+	margin-bottom: 20px;
+}
+
+#av-our-clients .information-our-clients .av-comment-client .thanks{
+	float: right;
+}
+
+.av-logo-client{
+	top: 100px;
+	position: absolute;
+}
+
+.information-our-clients{
+	height: 500px;
+}
+
+#av-contact{
+	margin-bottom: 50px;
+	margin-top: 50px;
+}
+
+#av-contact .av-description{
+	text-align: center;
+}
+
+#av-contact .av-title{
+	font-family: "Gilroy Bold";
+	color: #fff;
+}
+
+#form-contact-section{
+	margin-top: 30px;
+	margin-left: 50px;
+}
+
+#av-contact .av-title span{
+	color: #efc40d;
+}
+
+#av-contact .av-description{
+	font-size: 0.8em;
+    top: -10px;
+    position: relative;
+    left: 10px;
+}
+
+#av-contact .av-description span{
+	left: 0px;
+	color: #efc40d;
+	position: relative;
+}
+
+#av-contact .av-description::before{
+	content: "";
+	background: url(/public/img/arrow-light-right-hover.png) no-repeat top left;
+	width: 30px;
+    height: 30px;
+    background-size: contain;
+    position: absolute;
+    left: 50%;
+    margin-left: -146px;
+}
+
+#av-contact #contact-info p{
+	padding: 0px 0px 15px;
+}
+
+#av-contact #contact-info p span{
+	color: #efc40d;
+}
+#av-contact #contact-form{
+	float: left;
+	width: 400px;
+}
+
+#contact-form .btn-submit{
+	background: #efc40d;
+	color: #000;
+	font-size: 1.2em;
+	padding: 8px 25px;
+}
+
+.split-contact{
+	background: url(../img/line-split-form-contact.png) no-repeat top center;
+	width: 50px;
+	height: 350px;
+	background-size: contain;
+	margin-left: -70px;
+}
+
+#av-our-clients-horizontal{
+	background: #dfdfdf;
+	height: 120px;
+	padding: 10px;
+}
+
+#av-our-clients-horizontal2{
+	background: #fff;
+	height: 120px;
+	padding: 10px;
+	z-index: 10000;
+	position: relative;
+}
+
+#our-clients-horizontal-slider2 .item img{
+	height: 100px;
+	width: auto;
+	text-align: center;
+	margin: 0 auto;
+}
+
+#our-clients-horizontal-slider .item img{
+	height: 100px;
+	width: auto;
+	text-align: center;
+	margin: 0 auto;
+}
+
+#footer{
+	background: url(/public/img/bg-main-footer.png) no-repeat top center;
+	width: 100%;
+	height: 550px;
+	background-size: contain;
+	position: relative;
+}
+
+.footer-category{
+	background: transparent !important;
+	width: 100%;
+	height: 350px !important;
+	background-size: contain;
+	position: relative;
+}
+
+#footer .footer{
+	position: relative;
+	top: 170px;
+}
+
+#footer .footer li{
+	list-style-type: none;
+	position: relative;
+}
+
+#title1{
+	background: url(../img/icon-contact-1.png) no-repeat top center;
+	width: 250px;
+	height: 51px;
+	background-size: contain;
+	
+}
+
+#title2{
+	background: url(../img/icon-contact-2.png) no-repeat top center;
+	width: 250px;
+	height: 51px;
+	background-size: contain;
+	
+}
+
+#title3{
+	background: url(../img/icon-contact-3.png) no-repeat top center;
+	width: 250px;
+	height: 51px;
+	background-size: contain;
+	
+}
+
+.logo-footer{
+	left: -30px;
+	position: relative;
+}
+
+.office::after{
+	content: '';
+    background: url(../img/line-split-small-footer.png) no-repeat top center;
+    width: 20px;
+    height: 150px;
+	background-size: contain;
+    position: absolute;
+    bottom: 0px;
+}
+
+
+.office:first-child::after{
+	display: none;
+}
+
+#bottom-container{
+
+	    position: absolute;
+    background: url(/public/img/footer-bg.png) no-repeat top center;
+    width: 100%;
+    height: 350px;
+    background-size: cover;
+    bottom: 0px;
+    z-index: 102;
+}
+
+.office ul li.at1{
+	position: relative;
+	
+}
+
+.office ul li.at1 span{
+	padding-left: 20px;
+}
+
+.office ul .icon-location{
+	content: "";
+    background: url(../img/icon-location.png) no-repeat top center;
+    width: 16px;
+    height: 16px;
+    background-size: cover;
+    position: absolute;
+    top: 3px;
+	
+}
+.office ul .icon-mobile{
+	content: "";
+    background: url(../img/icon-contact.png) no-repeat top center;
+    width: 16px;
+    height: 16px;
+    background-size: cover;
+    position: absolute;
+    top: 3px;
+	
+}
+
+.office ul .icon-email{
+	content: "";
+    background: url(../img/icon-email.png) no-repeat top center;
+    width: 16px;
+    height: 16px;
+    background-size: cover;
+    position: absolute;
+    top: 3px;
+	
+}
+
+#av-object{
+	position: relative;
+    top: 308px;
+    width: 100%;
+    z-index: 101;
+   
+}
+
+#av-object #av-object-first{
+	 left: 50%;
+	 top: 150px;
+	 position: fixed;
+	 margin-left: -640px;
+}
+
+#av-object #av-object-last{
+	 right: 50%;
+	 top: 150px;
+	 position: fixed;
+	 margin-right: -640px;
+}
+
+#av-object-first ul{
+	position: relative;
+	top: -80px;
+}
+
+#av-object-first ul li{
+	list-style-type: none;
+	left: -20px;
+	position: relative;
+	padding-bottom: 30px;
+}
+
+#av-object-last ul{
+	position: relative;
+	top: -80px;
+}
+
+#av-object-last ul li{
+	list-style-type: none;
+	left: -20px;
+	position: relative;
+	padding-bottom: 30px;
+}
+
+.av-about .av-title{
+margin-top: 50px;
+ margin-bottom: 50px;
+ }
+ 
+ #av-welcome .av-title{
+	 margin-top: 0px;
+ }
+ 
+.av-about .av-title strong{
+	font-family: "Gilroy Bold";
+    text-align: center;
+    font-size: 1.4em;
+    color: #fff !important;
+   
+}
+
+.av-about .av-title span{
+	font-family: "Gilroy";
+	font-size: 0.9em !important;
+	color: #efc40d;
+	display: block;
+}
+
+.p-history{
+	font-family: "Gilroy";
+	font-size: 0.9em;
+	text-align: justify;
+}
+
+#av-history #p1{
+	left: -70px;
+	top: -30px;
+	color: #efc40d;
+}
+
+#av-history #p2{
+	left: -35px;
+	top: 10px;
+
+}
+
+#av-history #p3{
+	color: #efc40d;
+	top: -30px;
+
+}
+
+#av-history #p4{
+	top: 10px;
+	left: 35px;
+
+}
+
+
+#av-history #p5{
+	color: #efc40d;
+	top: -30px;
+	left: 70px;
+
+}
+
+#av-ourteam .av-title{
+	font-family: "Gilroy Bold";
+    text-align: center;
+    font-size: 3.5em !important;
+    color: #fff;
+    padding-top: 50px;
+}
+
+#av-ourteam .av-title .yellow{
+	color: #efc40d;
+}
+
+#av-ourteam .av-description{
+	text-align: center;
+}
+
+#info-director-main{
+	margin-top: 50px;
+}
+
+#content-director-main:before{
+	content: '';
+    background: url(../img/about/line-title-small.png) no-repeat top left;
+    width: 100px;
+    height: 20px;
+    background-size: 100%;
+    position: absolute;
+    top: 5px;
+}
+
+#content-director-main .job{
+	font-family: "Gilroy";
+	font-size: 2.2em;
+	line-height: 0.6em;
+	color: #fff;
+	padding-top: 30px;
+	display: block;
+}
+
+#content-director-main .name{
+	font-family: "Gilroy Bold";
+	font-size: 3.6em;
+	color: #efc40d;
+	display: block;
+}
+
+#content-director-main p{
+	font-size: 1em;
+	line-height: 1.6em;
+}
+
+#info-our-team{
+	margin-top: 30px;
+}
+
+#info-our-team .item .title{
+	display: none;
+	background: url(../img/about/bg-title-small.png) no-repeat top left;
+	width: 240px;
+    height: 60px;
+    background-size: 240px;
+    position: absolute;
+    bottom: 0px;
+    left: -1px;
+    padding: 5px 10px;
+}
+
+#info-our-team .item a{
+	display: block;
+	position: relative;
+}
+
+#info-our-team .item a .name{
+	font-family: "Gilroy Bold";
+	display: block;
+	color: #efc40d;	
+	font-size: 1.2em;
+	
+}
+
+#info-our-team .item a .job{
+	display: block;
+	color: #fff;
+	font-size: 1.2em;
+	
+}
+
+/* animate border */
+
+.live-border {
+    display: inline-block;
+    position: relative;
+    overflow: visible;
+}
+
+.live-border .border {
+    position: absolute;
+    background: #000;
+    overflow: hidden;
+}
+
+.live-border .border.top {
+    height: 1px;
+    width: 100%;
+    top: 0px;
+    left: 0px;
+}
+
+.live-border .border.right {
+    height: 100%;
+    width: 1px;
+    top: 0px;
+    right: 0px;
+}
+
+.live-border .border.bottom {
+    height: 1px;
+    width: 100%;
+    bottom: 0px;
+    left: 0px;
+}
+
+.live-border .border.left {
+    height: 100%;
+    width: 1px;
+    top: 0px;
+    left: 0px;
+}
+
+.live-border .border .bar {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #efc40d;
+    left: 0px;
+    top: 0px;
+    z-index: 99;
+}
+
+.live-border .border.top .bar {
+    left: 100%;
+    animation: live-border-animate-top 1s linear 1s infinite;
+}
+
+.live-border .border.right .bar {
+    top: 100%;
+    animation: live-border-animate-right 1s linear 0.5s infinite;
+}
+
+.live-border .border.bottom .bar {
+    left: -100%;
+    animation: live-border-animate-bottom 1s linear 0s infinite;
+}
+
+.live-border .border.left .bar {
+    top: -100%;
+    animation: live-border-animate-left 1s linear 1.5s infinite;
+}
+
+@keyframes live-border-animate-top {
+    0%{
+        left: 100%;
+    }
+    100%{
+        left: -100%;
+    }
+}
+
+@keyframes live-border-animate-right {
+    0%{
+        top: 100%;
+    }
+    100%{
+        top: -100%;
+    }
+}
+
+@keyframes live-border-animate-bottom {
+    0%{
+        left: -100%;
+    }
+    100%{
+        left: 100%;
+    }
+}
+
+@keyframes live-border-animate-left {
+    0%{
+        top: -100%;
+    }
+    100%{
+        top: 100%;
+    }
+}
+
+#info-our-team .col-md-3{
+	position: relative;
+}
+
+#info-our-team .row{
+	height: 240px;
+	overflow: hidden;
+
+}
+
+
+#main-equipment{
+	background: linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)), url(../img/ec25884d8d45771b2e54.jpg) no-repeat top center;
+	width: 1280px;
+	height: auto;
+	background-size: cover;
+	margin: 0 auto;
+}
+
+#av-category{
+	margin-top: 120px;
+	padding: 10px 30px;
+	width: 100%;
+	height: 700px;
+	background: rgb(0,0,0,0.6);
+}
+
+#av-detail{
+	margin-top: 120px;
+	padding: 10px 30px;
+	width: 100%;
+	height: 780px;
+	background: rgb(0,0,0,0.6);
+}
+
+.av-category h1.av-title{
+	font-family: "Gilroy";
+	text-align: left;
+    font-size: 2.3em;
+    color: #fff;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.av-category h1.av-title span{
+	color: #efc40d;
+}
+
+.av-category h1.av-title:after{
+	content: '';
+	background: url(../img/audio/bg-title.png) no-repeat top left;
+	width: 720px;
+    height: 50px;
+	background-size: contain;
+    position: absolute;
+    top: 16px;
+    right: 30px;
+}
+
+.av-category .av-description{
+	text-indent: 50px;
+}
+
+#av-category-info{
+	padding: 30px 80px;
+}
+
+
+#av-category-info .owl-nav{
+	display: block;
+	position: absolute;
+	top: 30px;
+	width: 100%;
+}
+
+#av-category-info .owl-nav img{
+	width: 40px;
+}
+
+#av-category-info .owl-nav .owl-prev{
+	left: -80px;
+	position: absolute;
+}
+
+#av-category-info .owl-nav .owl-prev:focus, #av-category-info .owl-nav .owl-next:focus{
+	outline: none;
+}
+
+#av-category-info .owl-nav .owl-next{
+	right: -80px;
+	position: absolute;
+}
+
+#av-category-info .owl-carousel .owl-item img{
+	height: 115px;
+	width: auto;
+}
+
+#av-category-horizontal-slider .item{
+	background: transparent;
+}
+
+#av-category-horizontal-slider .item:hover{
+	background: rgba(113, 112, 121, 0.8);
+	transition: background 200ms ease-in-out;
+	height: 150px;
+}
+
+#av-category-horizontal-slider .item span{
+	display: none;
+}
+
+#av-category-slider{
+	height: 200px;
+}
+
+#av-category-horizontal-slider .item:hover span{
+	display: block;
+    position: relative;
+    top: 6px;
+    text-align: center;
+}
+
+#av-category-horizontal-slider .item:hover::before{
+	content: '';
+    background: url(../img/audio/bg-title-eq.png) no-repeat top left !important;
+    width: 100%;
+    height: 30px;
+    background-size: 102% 30px !important;
+    position: absolute;
+    bottom: 0px;
+}
+
+#av-category-listing ul li{
+	list-style-type: none;
+	position: relative;
+	padding: 12px;
+
+}
+
+#av-category-listing ul li a:hover{
+	color: #fff;
+}
+
+#av-category-listing ul li:before{
+	content: '';
+	background: url(../img/audio/check-item.png) no-repeat top left;
+	width: 28px;
+	height: 28px;
+	background-size: contain;
+	position: absolute;
+	left: -25px;
+    top: 0px;
+}
+
+#av-detail-info .item{
+	background: rgba(113, 112, 121, 0.8);
+	height: 230px;
+	padding: 30px 0px;
+}
+
+#av-detail-info .item .live-border{
+	width: 100%;
+}
+
+#av-detail-info .item img{
+	width: 100%;
+    height: 160px;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+#av-detail-info .item .thumb .title{
+	background: url(../img/audio/bg-title-detail.png) no-repeat top left !important;
+	width: 100%;
+    height: 42px;
+    background-size: 100% 42px !important;
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    text-align: center;
+    padding: 10px;
+    display: none;
+}
+
+#av-detail-info .item .thumb a{
+	text-decoration: none;
+	color: #fff;
+}
+
+#av-detail-info{
+	margin-top: 50px;
+	
+}
+
+
+#av-detail-info .row{
+	height: 231px;
+}
+
+
+/*#av-detail-info .item .thumb a:hover .title{
+	display: block;
+}*/
+
+ul.checklist{
+	position: relative;
+}
+ul.checklist li:before{
+	content: '';
+	background: url(../img/audio/check-item.png) no-repeat top left;
+	width: 28px;
+	height: 28px;
+	background-size: contain;
+    position: absolute;
+    left: 14px;
+}
+
+.gallery_product a .title{
+	display: none;
+	background: url(../img/about/bg-title-small.png) no-repeat top left;
+    width: 350px;
+    height: 40px;
+    background-size: 350px;
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    padding: 5px 10px;
+}
+
+.gallery_product a .title .name {
+    font-family: "Gilroy Bold";
+    display: block;
+    color: #efc40d;
+    font-size: 1.2em;
+}
+
+#av-porfolio-info{
+	margin-top: 30px;
+}
+
+#av-porfolio{
+	margin-top: 100px;
+}

@@ -1,0 +1,9 @@
+{
+    "name": "Video",
+    "namespace": "Botble\\Video\\",
+    "provider": "Botble\\Video\\Providers\\VideoServiceProvider",
+    "author": "CMS Technologies",
+    "url": "https://botble.com",
+    "version": "1.0",
+    "description": "The description for module video"
+}

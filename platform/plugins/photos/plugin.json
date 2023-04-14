@@ -1,0 +1,9 @@
+{
+    "name": "Photos",
+    "namespace": "Botble\\Photos\\",
+    "provider": "Botble\\Photos\\Providers\\PhotosServiceProvider",
+    "author": "CMS Technologies",
+    "url": "https://geminilouis.com",
+    "version": "1.0",
+    "description": "The description for module photos"
+}

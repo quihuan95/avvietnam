@@ -1,0 +1,9 @@
+{
+    "name": "Archive",
+    "namespace": "Botble\\Archive\\",
+    "provider": "Botble\\Archive\\Providers\\ArchiveServiceProvider",
+    "author": "Tuấn Louis",
+    "url": "http://geminilouis.com",
+    "version": "1.0",
+    "description": "Hiển thị danh sách bài viết theo kiểu archive blog"
+}

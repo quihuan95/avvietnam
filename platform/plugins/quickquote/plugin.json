@@ -1,0 +1,9 @@
+{
+    "name": "Quickquote",
+    "namespace": "Botble\\Quickquote\\",
+    "provider": "Botble\\Quickquote\\Providers\\QuickquoteServiceProvider",
+    "author": "CMS Technologies",
+    "url": "https://geminilouis.com",
+    "version": "1.0",
+    "description": "The description for module quickquote"
+}
