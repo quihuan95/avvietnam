@@ -3,6 +3,15 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 @endphp
 <script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
 <style>
+	@media only screen and (max-width: 768px){
+		.nav-bread{
+			margin-top: 50px !important;
+		}
+		.post__content img{
+			width: 100%;
+			height: auto;
+		}
+	}
 	.av-category h1.av-title:nth-word(0){
 		color: #000 !important;
 	}
@@ -81,7 +90,6 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 }
 
 .breadcrumb{
-	top: 120px;
     position: relative;
     background: transparent;
 }
@@ -95,7 +103,7 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 }
 
 #av-category-info{
-	padding: 30px 0px !important;
+	padding: 15px 0px !important;
 }
 
 .page-sidebar ul{
@@ -121,6 +129,9 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 	background: none;
 }
 
+.av-category h1.av-title{
+	margin-top: 0px;
+}
 .widget_archive{
 	margin-bottom: 30px;
 }
@@ -132,6 +143,16 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 
 }
 
+.post__content h1 span{
+	font-size: 30px !important;
+}
+
+.content_post img {
+    width: auto !important;
+    height: auto !important;
+    max-width: 100%;
+}
+
 </style>
 
 <section id="main-equipment">
@@ -141,40 +162,39 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 		<div class="row">
 
 
-			<div class="col-md-10 col-md-offset-1">
+			<div class="col-md-12 col-md-offset-0">
 			<section class="nav-bread">
 					<ul class="breadcrumb">
 			 {!! breadcrumbs(85) !!}
 					</ul>
 				</section>
 
-				<section id="av-category" class="av-container av-category">
+			<section id="av-category" class="av-category">
 
 
 
 				<div id="av-category-info">
 					<div class="row">
-						<div class="col-md-9">
+						<div class="col-md-9 content_post">
 
-
-	<div class="post__content">
-			<h1 class="av-title"><span class="st-word">{{ $post->name }}</span></h1>
-			<span class="post__created-at"><i class="ion-clock"></i><a href="#">{{ date_from_database($post->created_at, 'M d, Y') }}</a></span>
-        @if (defined('GALLERY_MODULE_SCREEN_NAME') && !empty($galleries = gallery_meta_data($post)))
-            {!! render_object_gallery($galleries, ($post->categories()->first() ? $post->categories()->first()->name : __('Uncategorized'))) !!}
-        @endif
-        <p>{{ $post->description }}</p>
-        {!! $post->content !!}
-
-         @if (!$post->tags->isEmpty())
-                <span class="post__tags"><i class="ion-pricetags"></i>
-                    @foreach ($post->tags as $tag)
-                        <a href="{{ $tag->url }}">{{ $tag->name }}</a>
-                    @endforeach
-                </span>
-            @endif
-        <div class="fb-like" data-href="{{ Request::url() }}" data-layout="standard" data-action="like" data-show-faces="false" data-share="true"></div>
-    </div>
+                    	<div class="post__content">
+                    			<h1 class="av-title"><span class="st-word">{{ $post->name }}</span></h1>
+                    			<span class="post__created-at"><i class="ion-clock"></i><a href="#">{{ date_from_database($post->created_at, 'M d, Y') }}</a></span>
+                            @if (defined('GALLERY_MODULE_SCREEN_NAME') && !empty($galleries = gallery_meta_data($post)))
+                                {!! render_object_gallery($galleries, ($post->categories()->first() ? $post->categories()->first()->name : __('Uncategorized'))) !!}
+                            @endif
+                            <p>{{ $post->description }}</p>
+                            {!! $post->content !!}
+                    
+                             @if (!$post->tags->isEmpty())
+                                    <span class="post__tags"><i class="ion-pricetags"></i>
+                                        @foreach ($post->tags as $tag)
+                                            <a href="{{ $tag->url }}">{{ $tag->name }}</a>
+                                        @endforeach
+                                    </span>
+                                @endif
+                            <div class="fb-like" data-href="{{ Request::url() }}" data-layout="standard" data-action="like" data-show-faces="false" data-share="true"></div>
+                        </div>
 
 						</div>
 						<div class="col-md-3">
@@ -198,35 +218,5 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 
 </section><!-- #main -->
 
-<section id="av-our-clients-horizontal2" class="av-container">
-			  	<div class="container">
-			  		<div class="row">
-			  			<div id="our-clients-horizontal-slider2" class="owl-carousel owl-theme">
-			  		<div class="item">
-				  		<img src="/public/img/audio/logo1.png" alt="logo-ey">
-				  	</div>
-			  		<div class="item">
-			  		<img src="/public/img/audio/logo-02.png" alt="logo-coty" >
-			  		</div>
-			  		<div class="item">
-			  		<img src="/public/img/audio/logo-03.png" alt="logo-viettel">
-			  		</div>
-			  		<div class="item">
-			  		<img src="/public/img/audio/logo-04.png" alt="logo-viags">
-			  		</div>
-			  		<div class="item">
-				  		<img src="/public/img/audio/logo-05.png" alt="logo-phuonglinh">
-				  	</div>
-				  	<div class="item">
-				  		<img src="/public/img/audio/logo-06.png" alt="logo-phuonglinh">
-				  	</div>
-				  	<div class="item">
-				  		<img src="/public/img/audio/logo-07.png" alt="logo-phuonglinh">
-				  	</div>
-
-				</div>
-			  		</div><!-- .row -->
-			  	</div><!-- .container -->
-
-		  	</section>
+{!! Theme::partial('clients') !!}
 

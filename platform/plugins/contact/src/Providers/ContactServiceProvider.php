@@ -31,7 +31,7 @@ class ContactServiceProvider extends ServiceProvider
             return new ContactReplyCacheDecorator(new ContactReplyRepository(new ContactReply));
         });
 
-        Helper::autoload(__DIR__ . '/../../helpers');
+       Helper::autoload(__DIR__ . '/../../helpers');
     }
 
     public function boot()
@@ -40,7 +40,7 @@ class ContactServiceProvider extends ServiceProvider
             ->loadAndPublishConfigurations(['permissions', 'email'])
             ->loadRoutes(['web'])
             ->loadAndPublishViews()
-            ->loadAndPublishTranslations()
+           // ->loadAndPublishTranslations()
             ->loadMigrations()
             ->publishAssets();
 

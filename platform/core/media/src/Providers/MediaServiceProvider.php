@@ -23,6 +23,7 @@ use Event;
 use Illuminate\Foundation\AliasLoader;
 use Illuminate\Routing\Events\RouteMatched;
 use Illuminate\Support\ServiceProvider;
+use Botble\Setting\Supports\SettingStore;
 
 /**
  * @since 02/07/2016 09:50 AM
@@ -55,6 +56,7 @@ class MediaServiceProvider extends ServiceProvider
             );
         });
 
+        
         AliasLoader::getInstance()->alias('RvMedia', RvMediaFacade::class);
     }
 
@@ -84,5 +86,8 @@ class MediaServiceProvider extends ServiceProvider
             GenerateThumbnailCommand::class,
             DeleteThumbnailCommand::class,
         ]);
+        
+        
+       
     }
 }

@@ -7,9 +7,7 @@
 		<div class="row">
 			<div id="slider-wrapper">
 
-			{!! do_shortcode('[simple-slider key="about-small"][/simple-slider]') !!}
-
-
+			{!! do_shortcode('[simple-slider key="about-us-slider"][/simple-slider]') !!}
 
 			</div>
 

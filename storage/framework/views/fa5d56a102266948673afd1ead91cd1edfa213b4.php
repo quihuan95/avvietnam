@@ -1,0 +1,1 @@
+<i class="fas fa-cloud-upload-alt"></i> <?php echo e(__('Import')); ?><?php /**PATH /www/wwwroot/avvietnam.com/platform/plugins/custom-field/resources/views//_partials/import.blade.php ENDPATH**/ ?>

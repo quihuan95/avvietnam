@@ -17,6 +17,7 @@ use Illuminate\Foundation\Application;
 use Illuminate\Routing\Events\RouteMatched;
 use Illuminate\Support\ServiceProvider;
 
+
 class SettingServiceProvider extends ServiceProvider
 {
     use LoadAndPublishDataTrait;
@@ -101,6 +102,7 @@ class SettingServiceProvider extends ServiceProvider
                     'permissions' => ['settings.media'],
                 ]);
         });
+       
     }
 
     /**

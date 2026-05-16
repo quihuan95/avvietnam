@@ -83,7 +83,7 @@ class PostTable extends TableAbstract
                 if ($this->request()->input('action') === 'excel') {
                     return get_object_image($item->image, 'thumb');
                 }
-                return Html::image(get_object_image($item->image, 'thumb'), $item->name, ['width' => 50]);
+                return Html::image(get_object_image($item->image, 'large'), $item->name, ['width' => 50]);
             })
             ->editColumn('checkbox', function ($item) {
                 return table_checkbox($item->id);

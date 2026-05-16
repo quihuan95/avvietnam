@@ -8,6 +8,9 @@
 		right: 100px;
 		position: relative;
 	}
+	.email a:hover{
+		color: #efc40d;
+	}
 </style>
 <section id="av-contact" class="av-container section-04">
 			  	<h1 class="av-title">{{ __('CONTACT') }} <span>24/7</span></h1>
@@ -69,12 +72,10 @@
 			  			<div id="contact-info">
 			  				<p>{{ __('For best communication, please directly contact') }}:</p>
 
-			  				<p><span>Mr. Jackie Han - Event Manager:</span></p>
-			  				<p>+84.98.98.98.198</p>
-			  				<p>Whatapps/Viber/Zalo: +84.98.98.98.198</p>
-			  				<p>Skype: VietnameEvents.com</p>
-			  				<p>Wechat: <span>Jackiehan29</span></p>
-			  				<p>Email: <span>info@avvietnam.com</span></p>
+			  				<p><span>Hotline - Event Manager:</span></p>
+			  				<p>(+84)939.311.911 - (+84)913.311.911 - (+84)905.388.666</p>
+							<p class="email">Email: <br/> <a href="mailto:info@hoabinhtourist.com">info@hoabinhtourist.com</a> <br/> <a href="mailto:lan.pham@hoabinh-group.com">lan.pham@hoabinh-group.com</a></p>
+			  				
 			  			</div>
 			  		</div>
 

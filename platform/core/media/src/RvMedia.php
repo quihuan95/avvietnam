@@ -11,6 +11,7 @@ use Botble\Media\Repositories\Interfaces\MediaFileInterface;
 use Botble\Media\Repositories\Interfaces\MediaFolderInterface;
 use Botble\Media\Services\UploadsManager;
 use Botble\Media\Services\ThumbnailService;
+use Illuminate\Http\UploadedFile;
 use Exception;
 use File;
 use Illuminate\Support\Arr;
@@ -179,6 +180,7 @@ class RvMedia
      */
     public function handleUpload($fileUpload, $folderId = 0, $folderSlug = null): array
     {
+       
         if (!$fileUpload) {
             return [
                 'error'   => true,
@@ -328,11 +330,16 @@ class RvMedia
         if (!$file->canGenerateThumbnails()) {
             return false;
         }
-
+        
+     
         foreach ($this->getSizes() as $size) {
+        
             $readableSize = explode('x', $size);
+            $fileUpload = $this->getRealPath($file->url);
+            
             $this->thumbnailService
-                ->setImage(Storage::path($file->url))
+               ->setImage(Storage::url($fileUpload))
+               // ->setImage(Storage::disk('do_spaces')->path($file->url))
                 ->setSize($readableSize[0], $readableSize[1])
                 ->setDestinationPath(File::dirname($file->url))
                 ->setFileName(File::name($file->url) . '-' . $size . '.' . File::extension($file->url))
@@ -351,6 +358,23 @@ class RvMedia
         }
 
         return true;
+    }
+    
+    
+    public function getRealPath($url): string
+    {
+        $path = $this->isUsingCloud()
+            ? Storage::url($url)
+            : Storage::path($url);
+    
+        return Arr::first(explode('?v=', $path));
+    }
+    
+    public function isUsingCloud(): bool
+    {
+        $defaultDisk = config('filesystems.default');
+    
+        return config('filesystems.disks.' . $defaultDisk . '.driver', 'local') !== 'local';
     }
 
     /**
@@ -447,8 +471,20 @@ class RvMedia
      */
     public function url($path): string
     {
+        $path = trim($path);
+        
         if (Str::contains($path, 'https://')) {
             return $path;
+        }
+        
+        if (config('filesystems.default') === 'do_spaces' && (int)setting('media_do_spaces_cdn_enabled')) {
+            $customDomain = setting('media_do_spaces_cdn_custom_domain');
+
+            if ($customDomain) {
+                return $customDomain . '/' . ltrim($path, '/');
+            }
+
+            return str_replace('.digitaloceanspaces.com', '.cdn.digitaloceanspaces.com', Storage::url($path));
         }
 
         return Storage::url($path);
@@ -553,31 +589,65 @@ class RvMedia
      */
     public function getImageUrl($url, $size = null, $relativePath = false, $default = null)
     {
-        if (empty($url)) {
-            return $default;
+       $url = trim($url);
+       
+       if (empty($url)) {
+           return $default;
+       }
+       
+       if (Str::startsWith($url, ['data:image/png;base64,', 'data:image/jpeg;base64,'])) {
+           return $url;
+       }
+       
+       if (empty($size) || $url == '__value__') {
+           if ($relativePath) {
+               return $url;
+           }
+       
+           return $this->url($url);
+       }
+       
+       if ($url == $this->getDefaultImage(false, $size)) {
+           return url($url);
+       }
+       
+       if (
+           array_key_exists($size, $this->getSizes()) &&
+           $this->canGenerateThumbnails($this->getMimeType($this->getRealPath($url)))
+       ) {
+           $fileName = File::name($url);
+           $fileExtension = File::extension($url);
+       
+           $url = str_replace(
+               $fileName . '.' . $fileExtension,
+               $fileName . '-' . $this->getSize($size) . '.' . $fileExtension,
+               $url
+           );
+       }
+       
+       if ($relativePath) {
+           return $url;
+       }
+       
+       if ($url == '__image__') {
+           return $this->url($default);
+       }
+       
+       return $this->url($url);
+    }
+    
+    
+    public function canGenerateThumbnails(string|null $mimeType): bool
+    {
+        if (! $this->getConfig('generate_thumbnails_enabled')) {
+            return false;
         }
-
-        if ($url == $this->getDefaultImage()) {
-            return url($url);
+    
+        if (! $mimeType) {
+            return false;
         }
-
-        if ($size && array_key_exists($size, $this->getSizes())) {
-            $url = str_replace(
-                File::name($url) . '.' . File::extension($url),
-                File::name($url) . '-' . $this->getSize($size) . '.' . File::extension($url),
-                $url
-            );
-        }
-
-        if ($relativePath) {
-            return $url;
-        }
-
-        if ($url == '__image__') {
-            return $this->url($default);
-        }
-
-        return $this->url($url);
+    
+        return $this->isImage($mimeType) && ! in_array($mimeType, ['image/svg+xml', 'image/x-icon']);
     }
 
     /**
@@ -600,6 +670,37 @@ class RvMedia
         }
 
         return $this->getImageUrl($this->getDefaultImage(), null, $relativePath);
+    }
+    
+    public function getMediaDriver(): string
+    {
+        return setting('media_driver', 'public');
+    }
+    
+    public function setDoSpacesDisk($config)
+    {
+        if (
+            ! $config['key'] ||
+            ! $config['secret'] ||
+            ! $config['region'] ||
+            ! $config['bucket'] ||
+            ! $config['endpoint']
+        ) {
+            return;
+        }
+
+        config()->set([
+            'filesystems.disks.do_spaces' => [
+                'driver' => 's3',
+                'visibility' => 'public',
+                'throw' => true,
+                'key' => $config['key'],
+                'secret' => $config['secret'],
+                'region' => $config['region'],
+                'bucket' => $config['bucket'],
+                'endpoint' => $config['endpoint'],
+            ],
+        ]);
     }
 
     /**

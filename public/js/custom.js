@@ -2,7 +2,7 @@ function navtext(selector)
         {
             var nav;
             if(selector){
-                nav = ["<img src='/public/img/arrow-light-left.png'>","<img src='public/img/arrow-ligh-right.png'>"];
+                nav = ["<img src='/img/arrow-light-left.png'>","<img src='/img/arrow-ligh-right.png'>"];
             }else{
                 nav = '';
             }
@@ -15,7 +15,7 @@ function navtext(selector)
         var autoplay = $(el).data('autoplay') ?? true;
         var margin = $(el).data('margin') ?? 5;
         var nav = $(el).data('nav') ?? false;
-        var navText = ["<img src='/public/img/arrow-light-left.png'>","<img src='public/img/arrow-ligh-right.png'>"];
+        var navText = ["<img src='/img/arrow-light-left.png'>","<img src='/img/arrow-ligh-right.png'>"];
         if(($(this).attr('id') == 'our-clients-horizontal-slider') || ($(this).attr('id') ==  'av-category-horizontal-slider')){
         if(!isMobile())	{
             countItem = 5;
@@ -122,13 +122,13 @@ function getLightHtmlByPosition(lighttype){
 
     	htmlAVService += '<ul>';
 		htmlAVService += '<li>';
-		htmlAVService += '<img src="/public/img/'+lighttype+'.png" alt="'+lighttype+'" width="60" >';
+		htmlAVService += '<img src="/img/'+lighttype+'.png" alt="'+lighttype+'" width="60" >';
 		htmlAVService += '</li>';
 		htmlAVService += '<li>';
-		htmlAVService += '<img src="/public/img/'+lighttype+'.png" alt="'+lighttype+'" width="60" >';
+		htmlAVService += '<img src="/img/'+lighttype+'.png" alt="'+lighttype+'" width="60" >';
 		htmlAVService += '</li>';
 		htmlAVService += '<li>';
-		htmlAVService += '<img src="/public/img/'+lighttype+'.png" alt="'+lighttype+'" width="60" >';
+		htmlAVService += '<img src="/img/'+lighttype+'.png" alt="'+lighttype+'" width="60" >';
 		htmlAVService += '</li>';
 		htmlAVService += '</ul>';
 
@@ -163,16 +163,16 @@ if(isMobile()){
 
 
 		$("#banner .owl-prev img, #our-clients-slider .owl-prev img, #av-category-horizontal-slider .owl-prev img").hover(function(){
-			$(this).attr('src', '/public/img/arrow-light-left-hover.png');
+			$(this).attr('src', '/img/arrow-light-left-hover.png');
 		},function(){
-			$(this).attr('src', '/public/img/arrow-light-left.png');
+			$(this).attr('src', '/img/arrow-light-left.png');
 
 		});
 
 		$("#banner .owl-next img, #our-clients-slider .owl-next img, #av-category-horizontal-slider .owl-next img").hover(function(){
-			$(this).attr('src', '/public/img/arrow-light-right-hover.png');
+			$(this).attr('src', '/img/arrow-light-right-hover.png');
 		},function(){
-			$(this).attr('src', '/public/img/arrow-ligh-right.png');
+			$(this).attr('src', '/img/arrow-ligh-right.png');
 
 		});
 
@@ -191,11 +191,11 @@ if(isMobile()){
     var height = $(window).scrollTop();
 
     if(height  > 10) {
-         $("#top-navbar-menu").css('background', 'rgb(0, 0, 0, 0.9) url(/public/img/khungsat-ngang.png) repeat-x top left');
+         $("#top-navbar-menu").css('background', 'rgb(0, 0, 0, 0.9) url(/img/khungsat-ngang.png) repeat-x top left');
          $("#top-navbar-menu").css('background-size', '125px 40px');
         // $("#top-navbar-menu").css('margin-top', '0px');
     }else{
-	    $("#top-navbar-menu").css('background', 'url(/public/img/khungsat-ngang.png) repeat-x top left');
+	    $("#top-navbar-menu").css('background', 'url(/img/khungsat-ngang.png) repeat-x top left');
 	    $("#top-navbar-menu").css('background-size', '125px 40px');
 	    // $("#top-navbar-menu").css('margin-top', '20px');
     }
@@ -236,8 +236,8 @@ if(isMobile()){
    if(AVServicePositionTOP != 0 && height <= AVServicePositionTOP){
 	   spaceTop = '100px';
 
-	   $("#av-object-first").html('<img src="/public/img/loa-line-array.png" alt="loa-line-array" width="90" >');
-	  $("#av-object-last").html('<img src="/public/img/loa-line-array.png" alt="loa-line-array" width="90" >');
+	   $("#av-object-first").html('<img src="/img/loa-line-array.png" alt="loa-line-array" width="90" >');
+	  $("#av-object-last").html('<img src="/img/loa-line-array.png" alt="loa-line-array" width="90" >');
 
    }else if(height > AVServicePositionTOP && height < AVOurClientsTOP){
 	  // alert(1);

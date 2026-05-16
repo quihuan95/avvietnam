@@ -1,0 +1,4 @@
+<?php $__currentLoopData = $supportedLocales; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $localeCode => $properties): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
+<link rel="alternate" href="<?php echo e(url('')); ?>/<?php echo e($localeCode); ?>/<?php echo e(ltrim(str_replace(url(''), '', url()->current()), '/')); ?>" hreflang="<?php echo e($localeCode); ?>" />
+<?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?>
+<?php /**PATH /www/wwwroot/avvietnam.com/platform/plugins/language/resources/views//partials/hreflang.blade.php ENDPATH**/ ?>

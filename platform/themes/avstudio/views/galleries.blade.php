@@ -10,7 +10,6 @@
 		display: none;
 	}
 	.breadcrumb{
-	top: 120px;
     position: relative;
     background: transparent;
 }
@@ -113,7 +112,7 @@
     border-radius: 5px;
     text-align: center;
     color: #42B32F;
-    margin-bottom: 30px;
+    margin-bottom: 5px;
 
 }
 .filter-button:hover
@@ -186,7 +185,7 @@
 
 .lg-actions .lg-prev:hover:before{
 	content: "  ";
-	background: url(/public/img/arrow-light-left-hover.png) no-repeat top center;
+	background: url(/img/arrow-light-left-hover.png) no-repeat top center;
 	width: 50px;
 	height: 50px;
 	display: block;
@@ -195,7 +194,7 @@
 
 .lg-actions .lg-prev:before{
 	content: "  ";
-	background: url(/public/img/arrow-light-left.png) no-repeat top center;
+	background: url(/img/arrow-light-left.png) no-repeat top center;
 	width: 50px;
 	height: 50px;
 	display: block;
@@ -208,7 +207,7 @@
 
 .lg-actions .lg-next:before{
 	content: "  ";
-	background: url(/public/img/arrow-ligh-right.png) no-repeat top center;
+	background: url(/img/arrow-ligh-right.png) no-repeat top center;
 	width: 50px;
 	height: 50px;
 	display: block;
@@ -217,7 +216,7 @@
 
 .lg-actions .lg-next:hover:before{
 	content: "  ";
-	background: url(/public/img/arrow-light-right-hover.png) no-repeat top center;
+	background: url(/img/arrow-light-right-hover.png) no-repeat top center;
 	width: 50px;
 	height: 50px;
 	display: block;
@@ -289,7 +288,7 @@
 				</section>
 
 			<section id="av-category" class="av-category">
-				<section id="av-porfolio" class="av-container">
+				<section id="av-porfolio">
 				<h1 class="av-title"><span class="st-word">Galleries</span></h1>
 						<div id="av-porfolio-info">
 
@@ -321,7 +320,7 @@
 		 	<div class="gallery_product col-lg-4 col-md-4 col-sm-4 col-xs-6 filter group{{ $gallery->id }}" data-src="{{ get_object_image( $photo['img'], 'medium') }}">
 
 	            <a class="fancybox" rel="group{{ $gallery->id }}" href="{{ get_object_image($photo['img'], 'large') }}" title="{{ $photo['description'] }}">
-                <img src="{{ get_object_image($photo['img'], 'medium') }}" class="img-responsive grayscale">
+                <img src="{{ get_object_image($photo['img'], 'medium') }}" class="img-responsive">
 					<span class="title">
 				  			<span class="name">{{ $photo['description'] }}</span>
 				  	</span>
@@ -351,39 +350,7 @@
 </section><!-- #main -->
 
 
-
-
-<section id="av-our-clients-horizontal2" class="av-container">
-			  	<div class="container">
-			  		<div class="row">
-			  			<div id="our-clients-horizontal-slider2" class="owl-carousel owl-theme">
-			  		<div class="item">
-				  		<img src="/public/img/audio/logo1.png" alt="logo-ey">
-				  	</div>
-			  		<div class="item">
-			  		<img src="/public/img/audio/logo-02.png" alt="logo-coty" >
-			  		</div>
-			  		<div class="item">
-			  		<img src="/public/img/audio/logo-03.png" alt="logo-viettel">
-			  		</div>
-			  		<div class="item">
-			  		<img src="/public/img/audio/logo-04.png" alt="logo-viags">
-			  		</div>
-			  		<div class="item">
-				  		<img src="/public/img/audio/logo-05.png" alt="logo-phuonglinh">
-				  	</div>
-				  	<div class="item">
-				  		<img src="/public/img/audio/logo-06.png" alt="logo-phuonglinh">
-				  	</div>
-				  	<div class="item">
-				  		<img src="/public/img/audio/logo-07.png" alt="logo-phuonglinh">
-				  	</div>
-
-				</div>
-			  		</div><!-- .row -->
-			  	</div><!-- .container -->
-
-		  	</section>
+{!! Theme::partial('clients') !!}
 
 
 
@@ -402,39 +369,39 @@
 			});
 		*/
 		//var that = $(this);
-		$(document).ready(function(){
-
-
-			$(".gallery_product a").each(function(){
-
-			//$(this).insertBefore('<div class="live-border"><div class="border top"><div class="bar"></div></div><div class="border right"><div class="bar"></div></div><div class="border bottom"><div class="bar"></div></div><div class="border left"><div class="bar"></div></div></div>');
-
-				$(this).hover(function(){
-					$(this).liveBorder({
-            top: true,
-            right: true,
-            bottom: true,
-            left: true
-					});
-				//$(this).closest(".col-md-3").parent().css('margin-bottom','-1px');
-				$(this).children('.title').show();
-				$(this).children('img').removeClass('grayscale');
-				$(this).children('img').addClass('grayscale-hover');
-				}, function(){
-				$(this).children('.title').hide();
-				$(this).appendTo($(this).closest(".gallery_product"));
-				$(this).parent().find(".live-border").remove();
-				$(this).children('img').removeClass('grayscale-hover');
-				$(this).children('img').addClass('grayscale');
-				//$(this).closest(".col-md-3").parent().css('margin-bottom','0px');
-				//$(this).closest(".col-md-3").parent().next().css('margin-top','30px');
-
-
-				});
-
-
-			});
-		});
+// 		$(document).ready(function(){
+// 
+// 
+// 			$(".gallery_product a").each(function(){
+// 
+// 			//$(this).insertBefore('<div class="live-border"><div class="border top"><div class="bar"></div></div><div class="border right"><div class="bar"></div></div><div class="border bottom"><div class="bar"></div></div><div class="border left"><div class="bar"></div></div></div>');
+// 
+// 				$(this).hover(function(){
+// 					$(this).liveBorder({
+//             top: true,
+//             right: true,
+//             bottom: true,
+//             left: true
+// 					});
+// 				//$(this).closest(".col-md-3").parent().css('margin-bottom','-1px');
+// 				$(this).children('.title').show();
+// 				// $(this).children('img').removeClass('grayscale');
+// 				// $(this).children('img').addClass('grayscale-hover');
+// 				}, function(){
+// 				$(this).children('.title').hide();
+// 				$(this).appendTo($(this).closest(".gallery_product"));
+// 				$(this).parent().find(".live-border").remove();
+// 				// $(this).children('img').removeClass('grayscale-hover');
+// 				// $(this).children('img').addClass('grayscale');
+// 				//$(this).closest(".col-md-3").parent().css('margin-bottom','0px');
+// 				//$(this).closest(".col-md-3").parent().next().css('margin-top','30px');
+// 
+// 
+// 				});
+// 
+// 
+// 			});
+// 		});
 
 
 
@@ -513,5 +480,5 @@
 </script>
 
 <!--<script src="https://cdn.jsdelivr.net/picturefill/2.3.1/picturefill.min.js"></script>
-        <script src="/public/dist/js/lightgallery-all.js"></script>
+        <script src="/dist/js/lightgallery-all.js"></script>
          <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.1.13/jquery.mousewheel.min.js"></script>-->

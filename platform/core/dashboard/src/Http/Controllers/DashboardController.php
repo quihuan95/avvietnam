@@ -55,6 +55,7 @@ class DashboardController extends BaseController
      */
     public function getDashboard(Request $request)
     {
+    
         page_title()->setTitle(trans('core/dashboard::dashboard.title'));
 
         Assets::addScripts(['blockui', 'sortable', 'equal-height', 'counterup'])

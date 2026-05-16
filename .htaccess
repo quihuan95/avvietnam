@@ -1,4 +1,8 @@
-RewriteEngine On    
+RewriteEngine On 
+
+RewriteCond %{REQUEST_URI} ^/vi
+RewriteRule ^(.*)$ / [R=301,L]
+   
 #RewriteCond %{HTTPS} ^on$
 #RewriteRule ^(.*)$ https://avvietnam.com/$1 [NC,L,R]
 
@@ -6,3 +10,6 @@ RewriteEngine On
 RewriteCond %{REQUEST_URI} !^public
 
 RewriteRule ^(.*)$ public/$1 [L]
+
+
+

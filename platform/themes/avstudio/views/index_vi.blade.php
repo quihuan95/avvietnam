@@ -1,5 +1,5 @@
 @php
-\SeoHelper::openGraph()->setImage('http://avvietnam.com/public/img/logo-av.png');
+\SeoHelper::openGraph()->setImage('http://avvietnam.com/img/logo-av.png');
 \SeoHelper::openGraph()->setTitle(theme_option('seo_title'));
 \SeoHelper::openGraph()->setDescription(theme_option('seo_description'));
 \SeoHelper::openGraph()->setUrl('/');
@@ -8,7 +8,7 @@
 
 $meta = new \Botble\SeoHelper\SeoTwitter;
 $meta->setTitle(theme_option('seo_title'));
-$meta->addImage('http://avvietnam.com/public/img/logo-av.png');
+$meta->addImage('http://avvietnam.com/img/logo-av.png');
 $meta->setDescription(theme_option('seo_description'));
 \SeoHelper::setSeoTwitter($meta);
 
@@ -27,7 +27,7 @@ $meta->setDescription(theme_option('seo_description'));
 			<div id="bg-text-banner-slider" class="animate__animated animate__fadeInLeftBig">
 				<div class="title">AV VIETNAM</div>
 				<div class="description">
-					<p>Sô 1 Việt Nam, <span class="underline">chuyên</span> <br/> cung cấp <span class="strong">Thiết bị sự kiện</span></p>
+					<p>Số 1 Việt Nam, <span class="underline">chuyên</span> <br/> cung cấp <span class="strong">Thiết bị sự kiện</span></p>
 				</div>
 			</div>
 
@@ -52,7 +52,7 @@ $meta->setDescription(theme_option('seo_description'));
     		<div class="col-md-4">
     			<div class="av-item">
 	    			<a href="/pro-sound">
-	    			<img class="img-responsive av-thumbnail grayscale" src="/public/img/category/cat01.png">
+	    			<img class="img-responsive av-thumbnail grayscale" src="/img/category/cat01.png">
 	    			<span class="title">
     				<span class="yellow">Pro</span>
     				sound
@@ -63,7 +63,7 @@ $meta->setDescription(theme_option('seo_description'));
     		<div class="col-md-4">
     			<div class="av-item">
 	    			<a href="/pro-light">
-		    			<img class="img-responsive av-thumbnail grayscale" src="/public/img/category/cat02.png">
+		    			<img class="img-responsive av-thumbnail grayscale" src="/img/category/cat02.png">
 	    			<span class="title">
     				<span class="yellow">Pro</span>
     				light
@@ -74,7 +74,7 @@ $meta->setDescription(theme_option('seo_description'));
     		<div class="col-md-4">
     			<div class="av-item">
 	    			<a href="/video-display">
-		    			<img class="img-responsive av-thumbnail grayscale" src="/public/img/category/cat03.png">
+		    			<img class="img-responsive av-thumbnail grayscale" src="/img/category/cat03.png">
 	    			<span class="title">
     				<span class="yellow">Video</span>
     				Display
@@ -87,7 +87,7 @@ $meta->setDescription(theme_option('seo_description'));
     		<div class="col-md-4">
     			<div class="av-item">
 	    			<a href="/conf-equip">
-		    			<img class="img-responsive av-thumbnail grayscale" src="/public/img/category/cat04.png">
+		    			<img class="img-responsive av-thumbnail grayscale" src="/img/category/cat04.png">
 	    			<span class="title">
     				<span class="yellow">Conf.</span>
     				Equip
@@ -98,7 +98,7 @@ $meta->setDescription(theme_option('seo_description'));
     		<div class="col-md-4">
     			<div class="av-item">
 	    			<a href="/event-staffing">
-		    			<img class="img-responsive av-thumbnail grayscale" src="/public/img/category/cat05.png">
+		    			<img class="img-responsive av-thumbnail grayscale" src="/img/category/cat05.png">
 	    			<span class="title">
     				<span class="yellow">Event</span>
     				Staffing
@@ -109,7 +109,7 @@ $meta->setDescription(theme_option('seo_description'));
     		<div class="col-md-4">
     			<div class="av-item">
 	    			<a href="/stage-effects">
-	    			<img class="img-responsive av-thumbnail grayscale" src="/public/img/category/cat06.png">
+	    			<img class="img-responsive av-thumbnail grayscale" src="/img/category/cat06.png">
 	    			<span class="title">
     				<span class="yellow">Stage</span>
     				Effects
@@ -134,7 +134,7 @@ $meta->setDescription(theme_option('seo_description'));
 					  		<div class="row">
 					  			<div class="col-md-4">
 					  				<div class="av-logo-client">
-				  				<img src="/public/img/img-viettel-clients.png">
+				  				<img src="/img/img-viettel-clients.png">
 					  				</div>
 					  			</div>
 					  			<div class="col-md-8">
@@ -177,18 +177,18 @@ $meta->setDescription(theme_option('seo_description'));
 			  		<div class="row">
 			  			<div id="our-clients-horizontal-slider" class="owl-carousel owl-theme carousel">
 			  		<div class="item">
-				  		<img src="public/img/logo-ey.png" class="grayscale" alt="logo-ey">
+				  		<img src="/img/logo-ey.png" class="grayscale" alt="logo-ey">
 				  	</div>
 			  		<div class="item">
-			  		<img src="public/img/logo-coty.png" class="grayscale" alt="logo-coty" >
+			  		<img src="/img/logo-coty.png" class="grayscale" alt="logo-coty" >
 			  		</div>
 			  		<div class="item">
-			  		<img src="public/img/logo-viettel.png" class="grayscale" alt="logo-viettel">
+			  		<img src="/img/logo-viettel.png" class="grayscale" alt="logo-viettel">
 			  		</div>
 			  		<div class="item">
-			  		<img src="public/img/logo-viags.png" class="grayscale" alt="logo-viags">
+			  		<img src="/img/logo-viags.png" class="grayscale" alt="logo-viags">
 			  		</div>
-			  		<div class="item"><img src="public/img/logo-phuonglinh.png" class="grayscale" alt="logo-phuonglinh"></div>
+			  		<div class="item"><img src="/img/logo-phuonglinh.png" class="grayscale" alt="logo-phuonglinh"></div>
 
 				</div>
 			  		</div><!-- .row -->

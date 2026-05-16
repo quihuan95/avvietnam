@@ -15,12 +15,12 @@ use Botble\Quickquote\Models\Receive;
     .error{
         color: #ed4d49 !important;
     }
-	ul{
+	#quickquote-form ul{
 		padding-left: 0px;
 	}
-	ul li{
+	#quickquote-form ul li{
 		list-style-type: none;
-		padding: 5px 0px;
+		/* padding: 5px 0px; */
 	}
 	.btn-warning{
 		background: #efc40d !important;
@@ -111,7 +111,7 @@ use Botble\Quickquote\Models\Receive;
 @endif
 
 
-
+<p>WhatsApp/viber/zalo/wechat/ +84 939 311 911</p>
 @if ($message = Session::get('warning'))
 <div class="alert alert-warning alert-block">
     <button type="button" class="close" data-dismiss="alert">×</button>

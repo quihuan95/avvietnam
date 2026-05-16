@@ -10,6 +10,7 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 	}
 	.post__title a{
 		color: #efc40d;
+		font-size: 16px;
 	}
 	
 	.mb-40{
@@ -30,6 +31,9 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 	
 	.post__content{
 		text-align: justify;
+	}
+	.post__content p{
+		font-size: 16px;
 	}
 	
 	
@@ -81,7 +85,6 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 }
 
 .breadcrumb{
-	top: 120px;
     position: relative;
     background: transparent;
 }
@@ -136,10 +139,9 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 
 
 </style>
-
 <section id="main-equipment">
 
-<div class="container mt60">
+<div class="av-container mt60">
 
 		<div class="row">
 		
@@ -151,7 +153,7 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 					</ul>
 				</section>
 			
-				<section id="av-category" class="av-container av-category">
+				<section id="av-category" class="av-category">
 				<h1 class="av-title"><span class="st-word">{{ $name }}</span></h1>
 				<p class="av-description">{{ $description }}</p>
 				
@@ -222,37 +224,7 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 	
 </section><!-- #main -->
 
-<section id="av-our-clients-horizontal2" class="av-container">
-			  	<div class="container">
-			  		<div class="row">
-			  			<div id="our-clients-horizontal-slider2" class="owl-carousel owl-theme">
-			  		<div class="item">
-				  		<img src="/public/img/audio/logo1.png" alt="logo-ey">			  		
-				  	</div>
-			  		<div class="item">
-			  		<img src="/public/img/audio/logo-02.png" alt="logo-coty" >
-			  		</div>
-			  		<div class="item">
-			  		<img src="/public/img/audio/logo-03.png" alt="logo-viettel">
-			  		</div>
-			  		<div class="item">
-			  		<img src="/public/img/audio/logo-04.png" alt="logo-viags">
-			  		</div>
-			  		<div class="item">
-				  		<img src="/public/img/audio/logo-05.png" alt="logo-phuonglinh">
-				  	</div>
-				  	<div class="item">
-				  		<img src="/public/img/audio/logo-06.png" alt="logo-phuonglinh">
-				  	</div>
-				  	<div class="item">
-				  		<img src="/public/img/audio/logo-07.png" alt="logo-phuonglinh">
-				  	</div>
-   
-				</div>
-			  		</div><!-- .row -->
-			  	</div><!-- .container -->
-			 	
-		  	</section>
+{!! Theme::partial('clients') !!}
 
 <script>
 

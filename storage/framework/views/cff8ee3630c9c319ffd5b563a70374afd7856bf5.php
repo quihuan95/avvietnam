@@ -1,0 +1,1 @@
+<i class="fa fa-plus"></i> <?php echo e(trans('core/base::forms.create')); ?><?php /**PATH /www/wwwroot/avvietnam.com/platform/core/base/resources/views//elements/tables/actions/create.blade.php ENDPATH**/ ?>

@@ -64,6 +64,18 @@ return [
             'url' => env('AWS_URL'),
             'endpoint' => env('AWS_ENDPOINT'),
         ],
+        
+        'do_spaces' => [
+           'driver' => 's3',
+           'key' => env('DO_ACCESS_KEY_ID', '===AAACESS KEY==='),
+           'secret' => env('DO_SECRET_ACCESS_KEY', '===BBBSECRECT KEY==='),
+           'region' => env('DO_DEFAULT_REGION', 'sgp1'),
+           'bucket' => env('DO_BUCKET', 'laravel-spaces'),
+           'url' => env('DO_URL'),
+           'endpoint' => env('DO_ENDPOINT', 'https://sgp1.digitaloceanspaces.com'),
+           'bucket_endpoint' => true,
+           'visibility' => 'public'
+        ],
 
     ],
 

@@ -23,6 +23,7 @@
                             <select name="media_driver" class="ui-select" id="media_driver">
                                 <option value="public" @if (config('filesystems.default') === 'public') selected @endif>Public</option>
                                 <option value="s3" @if (config('filesystems.default') === 's3') selected @endif>Amazon S3</option>
+                                <option value="do_spaces" @if (config('filesystems.default') === 'do_spaces') selected @endif>DO</option>
                             </select>
                             <svg class="svg-next-icon svg-next-icon-size-16">
                                 <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#select-chevron"></use>
@@ -62,6 +63,45 @@
                                    value="{{ config('filesystems.disks.s3.endpoint') }}" placeholder="Ex: https://s3-ap-southeast-1.amazonaws.com/botble">
                         </div>
                     </div>
+                    
+                    <div class="do_spaces-config-wrapper" @if (config('filesystems.default') !== 'do_spaces') style="display: none;" @endif>
+                        <div class="form-group">
+                            <label class="text-title-field"
+                                   for="media_do_spaces_access_key_id">{{ trans('core/setting::setting.media.media_do_spaces_access_key_id') }}</label>
+                            <input type="text" class="next-input" name="media_do_spaces_access_key_id" id="media_do_spaces_access_key_id"
+                                   value="{{ config('filesystems.disks.do_spaces.key') }}" placeholder="Ex: AKIAIKYXBSNBXXXXXX">
+                        </div>
+                        <div class="form-group">
+                            <label class="text-title-field"
+                                   for="media_do_spaces_secret_key">{{ trans('core/setting::setting.media.media_do_spaces_secret_key') }}</label>
+                            <input type="text" class="next-input" name="media_do_spaces_secret_key" id="media_do_spaces_secret_key"
+                                   value="{{ config('filesystems.disks.do_spaces.secret') }}" placeholder="Ex: +fivlGCeTJCVVnzpM2WfzzrFIMLHGhxxxxxxx">
+                        </div>
+                        <div class="form-group">
+                            <label class="text-title-field"
+                                   for="media_do_spaces_default_region">{{ trans('core/setting::setting.media.media_do_spaces_default_region') }}</label>
+                            <input type="text" class="next-input" name="media_do_spaces_default_region" id="media_do_spaces_default_region"
+                                   value="{{ config('filesystems.disks.do_spaces.region') }}" placeholder="Ex: ap-southeast-1">
+                        </div>
+                        <div class="form-group">
+                            <label class="text-title-field"
+                                   for="media_do_spaces_bucket">{{ trans('core/setting::setting.media.media_do_spaces_bucket') }}</label>
+                            <input type="text" class="next-input" name="media_do_spaces_bucket" id="media_do_spaces_bucket"
+                                   value="{{ config('filesystems.disks.do_spaces.bucket') }}" placeholder="Ex: louis">
+                        </div>
+                        <div class="form-group">
+                            <label class="text-title-field"
+                                   for="media_do_spaces_endpoint">{{ trans('core/setting::setting.media.media_do_spaces_endpoint') }}</label>
+                            <input type="text" class="next-input" name="media_do_spaces_endpoint" id="media_do_spaces_endpoint"
+                                   value="{{ config('media_do_spaces_cdn_enabled') }}" placeholder="Ex: https://s3-ap-southeast-1.amazonaws.com/botble">
+                        </div>
+                         <div class="form-group">
+                            <label class="text-title-field"
+                                   for="media_do_spaces_cdn_custom_domain">{{ trans('core/setting::setting.media.media_do_spaces_cdn_custom_domain') }}</label>
+                            <input type="text" class="next-input" name="media_do_spaces_cdn_custom_domain" id="media_do_spaces_cdn_custom_domain"
+                                   value="{{ config('media_do_spaces_cdn_custom_domain') }}" placeholder="Ex: ">
+                        </div>
+                    </div>
 
                 </div>
             </div>
@@ -89,6 +129,12 @@
                    $('.s3-config-wrapper').show();
                } else {
                    $('.s3-config-wrapper').hide();
+               }
+               
+                if ($(this).val() === 'do_spaces') {
+                   $('.do_spaces-config-wrapper').show();
+               } else {
+                   $('.do_spaces-config-wrapper').hide();
                }
             });
         });

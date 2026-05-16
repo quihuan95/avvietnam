@@ -25,7 +25,7 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
         background-size: contain;
         position: absolute;
         float: right;
-        top: 16px;
+        top: 50%;
     }
 
     .av-category .h1.av-title .first-word {
@@ -83,13 +83,21 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 
 
 .breadcrumb{
-    top: 120px;
     position: relative;
     background: transparent;
 }
 
 .breadcrumb-item a{
     text-transform: capitalize;
+}
+
+.av-category h1.av-title {
+  font-family: "Gilroy";
+  text-align: left;
+  font-size: 1.8em;
+  color: #fff;
+  text-transform: uppercase;
+  position: relative;
 }
 
 .breadcrumb li a:hover,.breadcrumb li a:focus {
@@ -99,6 +107,8 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 .av-wrapper{
     display: flex;
     column-gap: 20px;
+    flex-direction: column;
+    row-gap: 20px;
 }
 
 .av-large-thumbnail-item{
@@ -109,9 +119,7 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
     width: 100%;
 }
 
-.av-content{
-    flex: 0 0 60%;
-}
+
 
 /*#av-category-horizontal-slider .owl-item .item img{
     width: 200px !important;
@@ -122,7 +130,7 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 
 <section id="main-equipment">
 
-<div class="container mt60">
+<div class="av-container mt60">
 
         <div class="row">
             <div class="col-md-10 col-md-offset-1">
@@ -161,37 +169,7 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 
 </section><!-- #main -->
 
-<section id="av-our-clients-horizontal2" class="av-container">
-                  <div class="container">
-                      <div class="row">
-                          <div id="our-clients-horizontal-slider2" class="owl-carousel owl-theme">
-                      <div class="item">
-                          <img src="/public/img/audio/logo1.png" alt="logo-ey">
-                      </div>
-                      <div class="item">
-                      <img src="/public/img/audio/logo-02.png" alt="logo-coty" >
-                      </div>
-                      <div class="item">
-                      <img src="/public/img/audio/logo-03.png" alt="logo-viettel">
-                      </div>
-                      <div class="item">
-                      <img src="/public/img/audio/logo-04.png" alt="logo-viags">
-                      </div>
-                      <div class="item">
-                          <img src="/public/img/audio/logo-05.png" alt="logo-phuonglinh">
-                      </div>
-                      <div class="item">
-                          <img src="/public/img/audio/logo-06.png" alt="logo-phuonglinh">
-                      </div>
-                      <div class="item">
-                          <img src="/public/img/audio/logo-07.png" alt="logo-phuonglinh">
-                      </div>
-
-                </div>
-                      </div><!-- .row -->
-                  </div><!-- .container -->
-
-              </section>
+{!! Theme::partial('clients') !!}
 
 <script>
 

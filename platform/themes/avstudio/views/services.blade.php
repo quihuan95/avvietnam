@@ -4,10 +4,10 @@
 			
 			<div id="banner" class="owl-carousel owl-theme">
     <div class="item">
-    	<img src="/public/images/Tinh%20hoa%20BB1a.jpg">
+    	<img src="/images/Tinh%20hoa%20BB1a.jpg">
     </div>
     <div class="item">
-    <img src="/public/images/TheQuintessenceofTonkinShowTicketinHanoi.jpg">
+    <img src="/images/TheQuintessenceofTonkinShowTicketinHanoi.jpg">
     
     </div>
     <div class="item"></div>
@@ -43,7 +43,7 @@
     		<div class="col-md-4">
     			<div class="av-item">
 	    			<a href="/pro-sound">
-	    			<img class="img-responsive av-thumbnail grayscale" src="/public/img/category/cat01.png">
+	    			<img class="img-responsive av-thumbnail grayscale" src="/img/category/cat01.png">
 	    			<span class="title">
     				<span class="yellow">Pro</span>
     				sound
@@ -54,7 +54,7 @@
     		<div class="col-md-4">
     			<div class="av-item">
 	    			<a href="/pro-light">
-		    			<img class="img-responsive av-thumbnail grayscale" src="/public/img/category/cat02.png">
+		    			<img class="img-responsive av-thumbnail grayscale" src="/img/category/cat02.png">
 	    			<span class="title">
     				<span class="yellow">Pro</span>
     				light
@@ -65,7 +65,7 @@
     		<div class="col-md-4">
     			<div class="av-item">
 	    			<a href="/video-display">
-		    			<img class="img-responsive av-thumbnail grayscale" src="/public/img/category/cat03.png">
+		    			<img class="img-responsive av-thumbnail grayscale" src="/img/category/cat03.png">
 	    			<span class="title">
     				<span class="yellow">Video</span>
     				Display
@@ -78,7 +78,7 @@
     		<div class="col-md-4">
     			<div class="av-item">
 	    			<a href="/conf-equip">
-		    			<img class="img-responsive av-thumbnail grayscale" src="/public/img/category/cat04.png">
+		    			<img class="img-responsive av-thumbnail grayscale" src="/img/category/cat04.png">
 	    			<span class="title">
     				<span class="yellow">Conf.</span>
     				Equip
@@ -89,7 +89,7 @@
     		<div class="col-md-4">
     			<div class="av-item">
 	    			<a href="/event-staffing">
-		    			<img class="img-responsive av-thumbnail grayscale" src="/public/img/category/cat05.png">
+		    			<img class="img-responsive av-thumbnail grayscale" src="/img/category/cat05.png">
 	    			<span class="title">
     				<span class="yellow">Event</span>
     				Staffing
@@ -100,7 +100,7 @@
     		<div class="col-md-4">
     			<div class="av-item">
 	    			<a href="/stage-effects">
-	    			<img class="img-responsive av-thumbnail grayscale" src="/public/img/category/cat06.png">
+	    			<img class="img-responsive av-thumbnail grayscale" src="/img/category/cat06.png">
 	    			<span class="title">
     				<span class="yellow">Stage</span>
     				Effects

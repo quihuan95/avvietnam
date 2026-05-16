@@ -10,10 +10,18 @@ Route::group(
       function () {
         Route::get("/", "AvstudioController@getIndex")->name("public.index");
 
+
+
+        Route::get("/attach/{id}", "AvstudioController@attach")->name(
+          "quote.download"
+        );
+
         Route::get("sitemap.xml", [
           "as" => "public.sitemap",
           "uses" => "AvstudioController@getSiteMap",
         ]);
+
+
 
         Route::get(
           "{slug?}" . config("core.base.general.public_single_ending_url"),
@@ -22,6 +30,8 @@ Route::group(
             "uses" => "AvstudioController@getView",
           ]
         );
+
+
 
         Route::post("/load/api/gallery", [
           "as" => "data.api.gallery",
@@ -47,10 +57,6 @@ Route::group(
           "as" => "api.public.get-post",
           "uses" => "ApiController@getPost",
         ]);
-
-        Route::get("/attach/{id}", "AvstudioController@attach")->name(
-          "quote.download"
-        );
       }
     );
   }

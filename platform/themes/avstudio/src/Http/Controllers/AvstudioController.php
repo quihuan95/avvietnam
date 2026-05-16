@@ -98,11 +98,12 @@ class AvstudioController extends PublicController
         $data = $this->getViewPost($result);
 
         $post = $data['post'];
-        if($post->categories->toArray()[0]['id'] !== 85){ // !=news
-            $result["view"] = 'equipment';
+        if ($post->categories->toArray()[0]['id'] !== 85) { // !=news
+          $result["view"] = 'equipment';
         }
-         //$post->categories->toArray()[0]['id']
+        //$post->categories->toArray()[0]['id']
       }
+
 
       if ($key == "about-us") {
         $result["view"] = $key;
@@ -116,12 +117,18 @@ class AvstudioController extends PublicController
         $result["view"] = $key;
       }
 
+
+
       if ($key == "news") {
         $result["view"] = $key;
       }
 
       if ($key == "tin-tuc") {
         $result["view"] = "news";
+      }
+
+      if ($key == "test-hls") {
+        $result["view"] = "test";
       }
       /*elseif($key == 'services'){
 		        $result['view'] = $key;
@@ -308,13 +315,13 @@ venue_name: "fdsfdf"
 
       $emailHandler
         ->send(
-        Theme::partial("quick-quote-email-template", $data),
-        $setting->get(
-          "plugins_contact_notice_subject",
-          "Your Infomation Quick quote"
-        ),
-        ['info@avvietnam.com', 'louis.standbyme@gmail.com']
-      );
+          Theme::partial("quick-quote-email-template", $data),
+          $setting->get(
+            "plugins_contact_notice_subject",
+            "Your Infomation Quick quote"
+          ),
+          ['cskh2@hoabinh-group.com', 'webmaster@hoabinh-group.com']
+        );
     } catch (Exception $exception) {
       return $response->setError()->setMessage($exception->getMessage());
     }
@@ -332,6 +339,7 @@ venue_name: "fdsfdf"
 
   public function attach($id)
   {
+
     $zip = new ZipArchive();
 
     $fileName = "attach.zip";
@@ -403,5 +411,10 @@ venue_name: "fdsfdf"
   public function getSiteMap()
   {
     return parent::getSiteMap();
+  }
+
+  public function testHls()
+  {
+    return Theme::scope("test")->render();
   }
 }

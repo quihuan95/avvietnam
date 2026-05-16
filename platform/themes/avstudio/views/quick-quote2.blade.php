@@ -113,37 +113,7 @@ use Botble\Blog\Repositories\Interfaces\PostInterface;
 
 </section><!-- #main -->
 
-<section id="av-our-clients-horizontal2" class="av-container">
-			  	<div class="container">
-			  		<div class="row">
-			  			<div id="our-clients-horizontal-slider2" class="owl-carousel owl-theme">
-			  		<div class="item">
-				  		<img src="/public/img/audio/logo1.png" alt="logo-ey">
-				  	</div>
-			  		<div class="item">
-			  		<img src="/public/img/audio/logo-02.png" alt="logo-coty" >
-			  		</div>
-			  		<div class="item">
-			  		<img src="/public/img/audio/logo-03.png" alt="logo-viettel">
-			  		</div>
-			  		<div class="item">
-			  		<img src="/public/img/audio/logo-04.png" alt="logo-viags">
-			  		</div>
-			  		<div class="item">
-				  		<img src="/public/img/audio/logo-05.png" alt="logo-phuonglinh">
-				  	</div>
-				  	<div class="item">
-				  		<img src="/public/img/audio/logo-06.png" alt="logo-phuonglinh">
-				  	</div>
-				  	<div class="item">
-				  		<img src="/public/img/audio/logo-07.png" alt="logo-phuonglinh">
-				  	</div>
-
-				</div>
-			  		</div><!-- .row -->
-			  	</div><!-- .container -->
-
-		  	</section>
+{!! Theme::partial('clients') !!}
 
 <script>
 	function showSub(o){
